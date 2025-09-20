@@ -1,0 +1,23 @@
+.container{
+    background-color: rgb(236, 229, 219);
+    border-radius: 10px;
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+.box{
+    background-color: hsl(180, 62%, 82%);
+    border-radius: 10px;
+    flex: 1 1 200px;
+     padding: 10px;
+}
+@media screen and (max-width: 576px)
+    {
+        .container{
+            display: grid;
+        flex-direction: column;
+
+        
+    }
+
+}
